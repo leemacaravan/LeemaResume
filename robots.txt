@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://leema.caravan.nyc/sitemap.xml
